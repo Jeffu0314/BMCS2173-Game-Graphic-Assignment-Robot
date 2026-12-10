@@ -1,0 +1,12 @@
+﻿  main.cpp
+C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\BMCS2173 Game Graphic Agm\main.cpp(320,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\BMCS2173 Game Graphic Agm\main.cpp(368,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\BMCS2173 Game Graphic Agm\main.cpp(462,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\BMCS2173 Game Graphic Agm\main.cpp(463,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\BMCS2173 Game Graphic Agm\main.cpp(483,37): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\BMCS2173 Game Graphic Agm\main.cpp(484,37): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\BMCS2173 Game Graphic Agm\main.cpp(487,37): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\BMCS2173 Game Graphic Agm\main.cpp(488,37): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\BMCS2173 Game Graphic Agm\main.cpp(1925,29): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\BMCS2173 Game Graphic Agm\main.cpp(1930,28): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+  BMCS2173 Game Graphic Agm.vcxproj -> C:\Users\HP\Desktop\RST material\Y2S2\BMCS2173 Game Graphic\Practical project\BMCS2173 Game Graphic Agm\Debug\BMCS2173 Game Graphic Agm.exe
